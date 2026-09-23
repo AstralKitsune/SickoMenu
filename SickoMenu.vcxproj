@@ -35,7 +35,6 @@
     </ProjectConfiguration>
   </ItemGroup>
   <ItemGroup>
-    <ClCompile Include="appdata\il2cpp-functions.cpp" />
     <ClCompile Include="events\CastVoteEvent.cpp" />
     <ClCompile Include="events\CheatDetectedEvent.cpp" />
     <ClCompile Include="events\DisconnectEvent.cpp" />

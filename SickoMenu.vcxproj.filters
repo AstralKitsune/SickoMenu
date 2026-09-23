@@ -313,9 +313,6 @@
     <ClCompile Include="rpc\CmdCheckMurder.cpp">
       <Filter>rpc</Filter>
     </ClCompile>
-    <ClCompile Include="appdata\il2cpp-functions.cpp">
-      <Filter>appdata</Filter>
-    </ClCompile>
     <ClCompile Include="hooks\PlayerBanData.cpp">
       <Filter>hooks</Filter>
     </ClCompile>
